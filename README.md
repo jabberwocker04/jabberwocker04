@@ -21,7 +21,7 @@
 
 - **원격 개발:** Android에서 PC의 Claude Code 세션을 제어하는 브리지 도구를 만들었습니다. (소스 비공개)
 - **공공데이터 활용:** 정부 지원사업 공고를 모으고 사용자 조건과 매칭해 추천 이유를 설명하는 도구를 개발 중입니다. (소스 비공개)
-- **백테스트·모의매매:** Python으로 전략을 실험하고 결과를 검증합니다. 공개 예제인 [VibeCodingPractice](https://github.com/jabberwocker04/VibeCodingPractice)는 모의매매·Telegram 알림과 제어까지 구현한 프로토타입입니다.
+- **백테스트·모의매매:** Python으로 전략을 실험하고, 모의매매와 Telegram 알림·제어를 구현했습니다. (소스 비공개)
 
 ## 경력
 
